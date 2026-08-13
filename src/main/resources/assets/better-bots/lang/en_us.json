@@ -1,0 +1,8 @@
+{
+	"carpet.rule.betterBots.desc": "Enables the /bot command and disables Carpet's /player command.",
+	"carpet.rule.betterBots.extra.0": "Cannot be enabled at the same time as commandPlayer.",
+	"carpet.rule.betterBots.extra.1": "When enabled, all online fake players are disconnected.",
+
+	"carpet.rule.botTimeout.desc": "Hours after the owner last joined before their bot is logged out.",
+	"carpet.rule.botTimeout.extra.0": "0 disables automatic logout. Bots stay online when the owner leaves multiplayer."
+}

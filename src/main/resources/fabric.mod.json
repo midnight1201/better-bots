@@ -11,7 +11,7 @@
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/better-bots/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -23,7 +23,6 @@
 		]
 	},
 	"mixins": [
-		"better-bots.mixins.json",
 		{
 			"config": "better-bots.client.mixins.json",
 			"environment": "client"
@@ -33,6 +32,7 @@
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.2",
 		"java": ">=25",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"carpet": "*"
 	}
 }
